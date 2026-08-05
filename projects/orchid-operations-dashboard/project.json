@@ -1,0 +1,11 @@
+{
+  "projectSlug": "orchid-operations-dashboard",
+  "client": "Orchid Systems",
+  "projectName": "Operations Dashboard",
+  "jiraProject": "OOD",
+  "jiraUrl": "https://expert-team-ky3nsmvy.atlassian.net/browse/OOD-1",
+  "driveUrl": "https://drive.google.com/drive/folders/1I400PrrMYWR8RfE-risyBIeTqtmxuXH2",
+  "startDate": "2026-07-13",
+  "fixture": true,
+  "fixtureVersion": 1
+}

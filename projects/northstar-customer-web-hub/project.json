@@ -1,0 +1,11 @@
+{
+  "projectSlug": "northstar-customer-web-hub",
+  "client": "Northstar Digital",
+  "projectName": "Customer Web Hub",
+  "jiraProject": "NCWH",
+  "jiraUrl": "https://expert-team-ky3nsmvy.atlassian.net/browse/NCWH-1",
+  "driveUrl": "https://drive.google.com/drive/folders/1b0ynHNJdxKmVHuTlXPUJXX55j4uVlGOR",
+  "startDate": "2026-07-10",
+  "fixture": true,
+  "fixtureVersion": 1
+}

@@ -1,0 +1,11 @@
+{
+  "projectSlug": "bluepeak-retail-campaign",
+  "client": "BluePeak Commerce",
+  "projectName": "Retail Campaign Site",
+  "jiraProject": "BRC",
+  "jiraUrl": "https://expert-team-ky3nsmvy.atlassian.net/browse/BRC-1",
+  "driveUrl": "https://drive.google.com/drive/folders/1o_kn2ls0TKjZeD0PcA1Y7hyAH0Cr6g-2",
+  "startDate": "2026-07-16",
+  "fixture": true,
+  "fixtureVersion": 1
+}
